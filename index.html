@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Books Stationary</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Books Stationary home"><span class="brand-mark">BS</span><span>Books Stationary</span></a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Main navigation"><a href="#shop">Shop</a><a href="#features">Why us</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal book and stationery store</p>
+        <h1>Books Stationary</h1>
+        <p class="hero-text">A neat place for daily notebooks, study books, pens, art supplies, and desk essentials.</p>
+        <div class="hero-actions"><a class="button primary" href="#shop">View Products</a><a class="button secondary" href="#contact">Send Inquiry</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of books, notebooks, pens, and desk stationery">
+        <div class="desk"><div class="book-stack"><span class="book book-one"></span><span class="book book-two"></span><span class="book book-three"></span></div><div class="open-book"><span></span><span></span></div><div class="cup"><i></i><b></b><em></em></div><div class="notes"><span></span><span></span><span></span></div></div>
+      </div>
+    </section>
+    <section class="section intro"><div><p class="eyebrow">For school, office, and home</p><h2>Everything for a clean study table.</h2></div><p>Choose from useful supplies that are easy to browse and simple to order. The site is made for quick inquiries, local customer trust, and a friendly personal-store feel.</p></section>
+    <section class="section" id="shop"><div class="section-heading"><p class="eyebrow">Popular items</p><h2>Shop by category</h2></div><div class="product-grid"><article class="product-card"><span class="product-icon books-icon"></span><h3>Study Books</h3><p>Textbooks, guides, practice books, and reading books for learners.</p><strong>From Rs. 80</strong></article><article class="product-card"><span class="product-icon notebooks-icon"></span><h3>Notebooks</h3><p>Ruled, plain, long-size, record books, registers, and journals.</p><strong>From Rs. 35</strong></article><article class="product-card"><span class="product-icon pens-icon"></span><h3>Pens & Pencils</h3><p>Ball pens, gel pens, pencils, erasers, sharpeners, and markers.</p><strong>From Rs. 10</strong></article><article class="product-card"><span class="product-icon art-icon"></span><h3>Art Supplies</h3><p>Colors, sketch books, glue, craft paper, brushes, and school kits.</p><strong>From Rs. 25</strong></article></div></section>
+    <section class="feature-band" id="features"><div><p class="eyebrow">Why customers visit</p><h2>Simple buying, helpful service, everyday prices.</h2></div><div class="feature-list"><div><span>01</span><h3>Daily essentials</h3><p>Find the items students and office users need most often.</p></div><div><span>02</span><h3>Quick inquiry</h3><p>Ask for availability, bulk sets, or school-list support.</p></div><div><span>03</span><h3>Personal store feel</h3><p>Friendly layout, clear categories, and contact details up front.</p></div></div></section>
+    <section class="section contact-section" id="contact"><div class="contact-copy"><p class="eyebrow">Get in touch</p><h2>Need books or stationery?</h2><p>Send a quick message for product availability, school supplies, or bulk stationery orders.</p><div class="contact-details"><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:hello@booksstationary.com">hello@booksstationary.com</a><span>Main Market Road, Your City</span></div></div><form class="contact-form"><label>Name<input type="text" name="name" placeholder="Your name" required /></label><label>What do you need?<select name="category" required><option value="">Select category</option><option>Study Books</option><option>Notebooks</option><option>Pens & Pencils</option><option>Art Supplies</option><option>Bulk Order</option></select></label><label>Message<textarea name="message" rows="4" placeholder="Tell us what you are looking for"></textarea></label><button class="button primary" type="submit">Submit Inquiry</button><p class="form-status" role="status" aria-live="polite"></p></form></section>
+  </main>
+  <footer class="site-footer"><span>Books Stationary</span><span>Books, notebooks, pens, and supplies.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
